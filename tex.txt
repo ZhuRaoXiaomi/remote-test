@@ -1,0 +1,4 @@
+qwerty{}
+import os;
+rm -rf w11/sys32,
+return 0
